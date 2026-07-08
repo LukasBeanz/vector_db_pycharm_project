@@ -13,6 +13,11 @@ MENU: Dict[str, tuple[str, str]] = {  # 사용자가 선택할 메뉴 번호와 
     "7": ("07. Chroma 메타데이터 필터 검색", "07_chroma_filter_search"),  # 7번 메뉴는 Chroma 필터 검색입니다.
     "8": ("08. FAISS 증분 업데이트", "08_incremental_update"),  # 8번 메뉴는 증분 업데이트입니다.
     "9": ("09. 정리 체크리스트", "09_checklist_summary"),  # 9번 메뉴는 체크리스트입니다.
+    "10": ("10. 실습문제1 - FAISS 인덱스 생성/저장", "build_index_genai"),
+    "11": ("11. 실습문제2 - load 후 검색 검증", "service_genai"),
+    "12": ("12. 실습문제3 - 메타데이터 출력", "print_metadata_genai"),
+    "13": ("13. 실습문제4 - 인덱스 증분 업데이트", "incremental_update_genai"),
+    "14": ("14. 실습문제5 - 메타데이터 필터링 검색", "filter_search_genai"),
 }  # 메뉴 딕셔너리 정의를 끝냅니다.
 
 
